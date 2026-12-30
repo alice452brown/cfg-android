@@ -1,0 +1,2 @@
+# cfg-android
+Configuration repository
